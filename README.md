@@ -1,5 +1,7 @@
 # Acquill US Tax
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-etchedy-acquill-us-tax-f119b86b/badge.svg)](https://www.tensorblock.co/mcp/servers/github-etchedy-acquill-us-tax-f119b86b)
+
 Search the Internal Revenue Code, Treasury regulations and IRS guidance from Claude, ChatGPT or any other AI app that takes MCP connectors. It is free, needs no sign-in or API key, and has no monthly limit.
 
 Address: `https://tax-us.acquill.com/mcp` (Streamable HTTP)
