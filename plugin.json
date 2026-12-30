@@ -1,0 +1,24 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "name": "acquill-us-tax",
+  "displayName": "Acquill US Tax",
+  "version": "1.0.0",
+  "description": "US federal tax research and calculators: Code, regulations, IRS guidance, dated rates, cited.",
+  "author": {
+    "name": "Acquill (Meralvox Inc.)",
+    "url": "https://acquill.com"
+  },
+  "homepage": "https://acquill.com/us-tax-connector",
+  "repository": "https://github.com/Etchedy/acquill-us-tax",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://tax-us.acquill.com/privacy",
+  "termsOfServiceUrl": "https://tax-us.acquill.com/terms",
+  "keywords": [
+    "tax",
+    "usa",
+    "irs",
+    "internal-revenue-code",
+    "accounting",
+    "mcp"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "acquill-us-tax",
+  "version": "1.0.0",
+  "description": "US federal tax research and calculators: Code, regulations, IRS guidance, dated rates, cited.",
+  "mcpServers": {
+    "acquill-us-tax": {
+      "httpUrl": "https://tax-us.acquill.com/mcp"
+    }
+  }
+}

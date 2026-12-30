@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.acquill.tax/us-tax",
+  "title": "Acquill US Tax",
+  "description": "US federal tax research and calculators: Code, regulations, IRS guidance, dated rates, cited.",
+  "repository": {
+    "url": "https://github.com/Etchedy/acquill-us-tax",
+    "source": "github"
+  },
+  "websiteUrl": "https://tax-us.acquill.com",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://tax-us.acquill.com/mcp"
+    }
+  ]
+}
